@@ -1,0 +1,26 @@
+<%- include('partials/header') %>
+
+<h2 style="text-align:center; margin-top:120px;">Bikes Inventory</h2>
+
+<form method="POST" action="/bikes/add" style="max-width:400px; margin:30px auto;">
+  <input name="name" placeholder="Bike Name">
+  <input name="price" placeholder="Price">
+  <input name="desc" placeholder="Description">
+  <button class="btn" type="submit">Add Bike</button>
+</form>
+
+<div class="grid">
+  <% bikes.forEach(b => { %>
+    <div class="card">
+      <h3><%= b.name %></h3>
+      <p><%= b.desc %></p>
+      <span>₹<%= b.price %></span>
+
+      <form method="POST" action="/bikes/delete/<%= b.id %>">
+        <button class="btn" style="margin-top:10px;">Delete</button>
+      </form>
+    </div>
+  <% }) %>
+</div>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2",
+    "name": "Himalayan 450",
+    "price": "550000",
+    "desc": "Adventure beast for mountains and off-road"
+  },
+  {
+    "id": "9ff693a1-0b25-4315-a82c-ab45a0a9de29",
+    "name": "Royal Enfield Hunter 350",
+    "price": "499000",
+    "desc": "Great for city rides "
+  },
+  {
+    "id": "301d2ac1-dbd6-4df9-af53-95e44950f778",
+    "name": "Meteor 350 Supernova",
+    "price": "597000",
+    "desc": "Great cruiser"
+  },
+  {
+    "id": "226ad02e-0e85-4c2e-bf5f-1a701ddb0d10",
+    "name": "Guerilla 450",
+    "price": "899000",
+    "desc": ""
+  },
+  {
+    "id": "8e91b95a-f231-4d07-b8d6-3b3088be6567",
+    "name": "Classic 350",
+    "price": "597000",
+    "desc": "Retro Classic"
+  }
+]
